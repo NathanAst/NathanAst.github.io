@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nathan Ast | GIS Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #2C3E50;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        header p {
+            margin: 5px 0 0 0;
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        nav {
+            background: #34495E;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            display: inline-block;
+            padding: 10px;
+        }
+        nav a:hover {
+            background-color: #2C3E50;
+            border-radius: 5px;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            color: #2C3E50;
+            margin-bottom: 20px;
+        }
+        .skills, .projects, .experience {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .skill, .project, .job {
+            background: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            flex: 1 1 calc(33% - 40px);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .contact form {
+            display: flex;
+            flex-direction: column;
+        }
+        .contact input, .contact textarea {
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 1em;
+        }
+        .contact button {
+            padding: 10px;
+            background-color: #2C3E50;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        .contact button:hover {
+            background-color: #34495E;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #2C3E50;
+            color: #fff;
+        }
+        @media (max-width: 768px) {
+            .skill, .project, .job {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Nathan Ast</h1>
+    <p>GIS Student</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="NathanAst_Resume.pdf" target="_blank">Resume</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div style="display:flex; gap:20px; align-items:flex-start; flex-wrap:wrap;">
+        <img src="Headshot.jpg" alt="Nathan Ast" style="width:220px; border-radius:8px;">
+        <p style="flex:1;">
+            Texas A&M GIS graduate with strong analytical skills, hands-on logistics experience, 
+            and a background in military aviation. Proven ability to work in fast-paced, high-risk 
+            environments requiring precision, teamwork, and problem-solving. Experienced in spatial 
+            thinking, technical workflows, and operational coordination. Re-enlisting in the U.S. Navy 
+            as an Aviation Rescue Swimmer in February 2026.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <div class="skill">ArcGIS Pro</div>
+        <div class="skill">ArcGIS Online</div>
+        <div class="skill">QGIS</div>
+        <div class="skill">Python</div>
+        <div class="skill">SQL</div>
+        <div class="skill">RStudio</div>
+        <div class="skill">HTML/CSS</div>
+        <div class="skill">Microsoft Office</div>
+    </div>
+</section>
+
+<section id="experience">
+    <h2>Work Experience</h2>
+    <div class="experience">
+        <div class="job">
+            <h3>Dock Worker | XPO Logistics | Bryan, TX | 2024</h3>
+            <ul>
+                <li>Loaded, unloaded, and organized freight using forklifts and pallet jacks</li>
+                <li>Verified shipment accuracy and maintained detailed inventory records</li>
+                <li>Ensured safe and efficient dock operations while meeting tight deadlines</li>
+                <li>Collaborated with drivers and warehouse teams to streamline workflow</li>
+            </ul>
+        </div>
+        <div class="job">
+            <h3>Naval Aircrewman (Aviation Rescue Swimmer) | U.S. Navy | 2019–2022</h3>
+            <ul>
+                <li>Demonstrated in-depth operational knowledge of the MH-60S helicopter</li>
+                <li>Applied search and rescue techniques to support mission readiness</li>
+                <li>Conducted pre-flight inspections for aircraft safety and reliability</li>
+                <li>Supported maintenance of aircraft systems and onboard equipment</li>
+                <li>Ensured safety of crew members and passengers during operations</li>
+            </ul>
+        </div>
+        <div class="job">
+            <h3>Forklift Operator | Old Dominion Freight Line | Wichita, KS / Fort Worth, TX | 2018–2019</h3>
+            <ul>
+                <li>Operated forklifts in compliance with OSHA standards and company policy</li>
+                <li>Interpreted shipping labels and routed freight efficiently</li>
+                <li>Maintained accurate records of inventory movement</li>
+                <li>Used proper strapping, bracing, and load-balancing techniques</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>Remembering 9/11: Mapping the Victims (ArcGIS StoryMap)</h3>
+            <p>
+                Texas A&M Geography and GIS Undergraduate Poster Competition Winner.
+                This interactive StoryMap visualizes the hometowns and demographics of
+                9/11 victims, combining spatial analysis with narrative mapping.
+            </p>
+            <p>
+                <a href="https://storymaps.arcgis.com/stories/af0508caeee2404d92b690f2e03c9fab" 
+                   target="_blank">View StoryMap</a>
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+        <form action="mailto:NathanAst33@gmail.com" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    &copy; 2025 Nathan Ast | GIS Portfolio
+</footer>
+
+</body>
+</html>
